@@ -1,0 +1,21 @@
+Module Area,Super Admin,Shipping Manager,Warehouse Staff,Delivery Agent
+Dashboard,CRUD,R,R,R
+Shipments — Create,C,C,C,—
+Shipments — View,R,R,R,R
+Shipments — Edit,U,U,U (own WH),—
+Shipments — Cancel,D,U,U (own WH),—
+Shipment Status Update,U,U,U,U
+Customers,CRUD,CRU,R,—
+Carriers,CRUD,CRU,R,—
+Warehouses,CRUD,CRU,R,—
+Routes,CRUD,CRUD,R,R
+Pickups,CRUD,CRUD,CRUD,R
+Tracking,CRUD,RU,R,U
+Delivery — Update,U,U,U,U
+Delivery — POD,U,U,U,U
+Reports,CRUD,CR,R,—
+Ledger / Invoices,CRUD,R,—,—
+Payments,CRUD,R,—,—
+Audit Logs,R,—,—,—
+User Management,CRUD,—,—,—
+System Config,CRUD,—,—,—
